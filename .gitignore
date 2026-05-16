@@ -1,0 +1,61 @@
+# =======================================================
+# REGLAS ESTRICTAS DE IGNORADO PARA UNITY (RUNTIME ERROR)
+# =======================================================
+
+# 1. Carpetas autogeneradas por Unity (¡NUNCA SE SUBEN!)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# 2. Archivos temporales y de caché de Unity
+sysinfo.txt
+*.crash
+crashlytics-build.properties
+
+# 3. Archivos autogenerados de Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 4. Archivos meta de cosas que no queremos trackear
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# 5. Compilaciones del juego (Builds)
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# 6. Basura del Sistema Operativo (Windows / macOS)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
