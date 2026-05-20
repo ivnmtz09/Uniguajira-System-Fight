@@ -7,7 +7,7 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    guid: b8741f228296f3349be121de386f29b6
   - enabled: 1
     path: Assets/Scenes/0_Menu_Inicio.unity
     guid: 823ef37bbc6ada342ad8bd9a80ae499b
@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/1_Seleccion_Personajes.unity
     guid: 3008b5f7a4c57d345bb16311f5c37e5c
+  - enabled: 0
+    path: Assets/Scenes/2_Seleccion_Campo.unity
+    guid: 410b8e3f72f1b6d4080df7925c826d16
   - enabled: 1
     path: Assets/Scenes/3_Pantalla_Resultados.unity
     guid: 980040b68a90abf4489c5269ecbc9629
